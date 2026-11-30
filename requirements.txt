@@ -1,0 +1,6 @@
+requests>=2.32
+psycopg[binary]>=3.2
+python-dotenv>=1.0
+fastapi[standard]>=0.115
+pandas>=2.2
+pyarrow>=17
